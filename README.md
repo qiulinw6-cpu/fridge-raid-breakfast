@@ -11,7 +11,9 @@ python3 main.py
 ```
 
 Requires Python 3 only. It prints the recipe (10-Minute Fridge-Raid Power
-Scramble, about 22g protein, one pan, no shopping needed).
+Scramble, about 22g protein, one pan, no shopping needed) and writes the
+same text to `/output/entry.txt`, as the bounty requires. The entry text is
+469 characters, inside the bounty gate of 1–1000 characters of UTF-8 text.
 
 ## License
 
