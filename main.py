@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """make.fun Mini: Fridge Raid Breakfast: The $5 Student Recipe Contest.
 
-Prints the entry: a 10-minute, high-protein student breakfast made from
-common fridge ingredients. Run: python3 main.py
+Prints the entry and writes it to /output/entry.txt, as the bounty requires:
+a 10-minute, high-protein student breakfast made from common fridge
+ingredients. Run: python3 main.py
 """
+
+import os
 
 ENTRY = """10-Minute Fridge-Raid Power Scramble (about 22g protein, one pan)
 Ingredients: 2 eggs, a handful of leftover rice, 1 slice of cheese, a splash of milk, soy sauce, spring onion if you have it.
@@ -14,6 +17,9 @@ No shopping, no extra dishes — eat straight from the pan."""
 
 
 def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
     print(ENTRY)
 
 
